@@ -1,0 +1,36 @@
+[
+  {
+    "id": 1,
+    "title": "The Joy of Vue",
+    "category": "Tech",
+    "content": "Vue 3 makes building modern web apps a breeze with its reactivity and simplicity.",
+    "author": "Zinkal",
+    "date": "2025-08-05"
+  },
+  {
+    "id": 2,
+    "title": "Top 5 Coding Playlists",
+    "category": "Lifestyle",
+    "content": "Stay in the zone with these lo-fi and deep focus music playlists.",
+    "author": "Deep",
+    "date": "2025-08-01"
+  },
+  {
+    "id": 3,
+    "title": "Tasty Tuesday: Veg Pizza",
+    "category": "Food",
+    "content": "This week, we tried a spicy paneer veg pizza recipe. Here's how it went...",
+    "author": "Sana",
+    "date": "2025-07-30"
+  },
+  {
+  "id": 4,
+  "title": "Homemade Paneer Pizza 🍕",
+  "category": "Food",
+  "content": "This spicy homemade paneer pizza is packed with flavors — soft paneer, colorful veggies, and a crispy base topped with tangy tomato sauce.",
+  "author": "Zinkal",
+  "date": "2025-08-05",
+  "image": "https://www.google.com/url?sa=i&url=https%3A%2F%2Ffreefoodphotos.com%2F&psig=AOvVaw1EkPlQVKG-qFtXjLusb_rN&ust=1754528691842000&source=images&cd=vfe&opi=89978449&ved=0CBUQjRxqFwoTCIjIm-_-9I4DFQAAAAAdAAAAABAE"
+}
+
+]
